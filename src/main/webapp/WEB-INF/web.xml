@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+         https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+  <welcome-file-list>
+    <welcome-file>welcome.jsp</welcome-file>
+  </welcome-file-list>
+<!--
+  <servlet>
+  <servlet-name>RegisterUserServlet</servlet-name>
+  <servlet-class>servlet.UserRegisterServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>RegisterUserServlet</servlet-name>
+<url-pattern>/registerUser</url-pattern>
+</servlet-mapping>
+
+  <servlet>
+    <servlet-name>LoginUserServlet</servlet-name>
+    <servlet-class>servlet.UserLoginServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>LoginUserServlet</servlet-name>
+    <url-pattern>/loginUser</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>RegisterVendorServlet</servlet-name>
+    <servlet-class>servlet.VendorAuthServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>RegisterVendorServlet</servlet-name>
+    <url-pattern>/registerVendor</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>LoginVendorServlet</servlet-name>
+    <servlet-class>servlet.VendorLoginServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>LoginVendorServlet</servlet-name>
+    <url-pattern>/loginVendor</url-pattern>
+  </servlet-mapping>-->
+</web-app>
